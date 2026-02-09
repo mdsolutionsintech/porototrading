@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO OPTIMIZATION - SOUTH AFRICA & LOCAL -->
+    <title>Poroto Trading | #1 Air Conditioning & Refrigeration South Africa | 24/7 HVAC</title>
+    <meta name="description" content="Poroto Trading is a premier Air Conditioning and Refrigeration contractor in South Africa. Expert AC installation, fridge repairs, and HVAC maintenance in Pretoria, Gauteng, and surrounding areas. Available 24/7.">
+    <meta name="keywords" content="Air Conditioning South Africa, Refrigeration repair SA, AC Installation Pretoria, Fridge repair Gauteng, HVAC contractor South Africa, Poroto Trading, Aircon service SA">
+    <link rel="canonical" href="https://porototrading.co.za/">
+    
+    <!-- Open Graph for Social Sharing -->
+    <meta property="og:title" content="Poroto Trading | Professional Refrigeration & Air-conditioning South Africa">
+    <meta property="og:description" content="Expert cooling solutions across South Africa. 24/7 Emergency repairs and installations. Serving Pretoria and Gauteng.">
+    <meta property="og:type" content="website">
+    
+    <!-- Structured Data (JSON-LD) for Local Business Ranking -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HVACBusiness",
+      "name": "Poroto Trading (Refrigeration and Air-conditioning)",
+      "image": "https://lh3.googleusercontent.com/p/AF1QipPSYBPLlxGnKRo_yr5Zz97ORNIMiI8Djmi0I2gU=s1600",
+      "@id": "",
+      "url": "https://porototrading.co.za/",
+      "telephone": "+27817500882",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "362 Leyds St, Arcadia",
+        "addressLocality": "Pretoria",
+        "addressRegion": "Gauteng",
+        "postalCode": "0002",
+        "addressCountry": "ZA"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -25.7498931,
+        "longitude": 28.2096466
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      }
+    }
+    </script>
+
+    <!-- External Assets -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; overflow-x: hidden; }
+        /* Landing Page logic: sections always visible */
+        .page-section { display: block; scroll-margin-top: 5rem; }
+        
+        .nav-link.active { color: #2563eb; font-weight: 700; }
+        .nav-link::after {
+            content: ''; display: block; width: 0; height: 2px; background: #2563eb;
+            transition: width .3s;
+        }
+        .nav-link.active::after { width: 100%; }
+        
+        .gsap-reveal { opacity: 0; transform: translateY(30px); }
+        
+        @keyframes ring {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7); }
+            70% { transform: scale(1.05); box-shadow: 0 0 0 15px rgba(34, 197, 94, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+        }
+        .whatsapp-pulse { animation: ring 2s infinite; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Top Info Bar -->
+    <div class="bg-blue-950 text-white py-2 px-4 text-xs md:text-sm border-b border-blue-900/50">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-6">
+                <span class="flex items-center gap-2"><i data-lucide="clock" class="w-4 h-4 text-blue-400"></i> <span class="font-medium">Open 24/7 South Africa</span></span>
+                <span class="hidden md:flex items-center gap-2"><i data-lucide="map-pin" class="w-4 h-4 text-blue-400"></i> Arcadia, Pretoria, SA</span>
+            </div>
+            <div class="flex items-center gap-6">
+                <a href="https://wa.me/27817500882" class="hover:text-green-400 flex items-center gap-2 transition-colors">
+                    <i data-lucide="message-square" class="w-4 h-4"></i> WhatsApp
+                </a>
+                <a href="tel:0817500882" class="hover:text-blue-400 flex items-center gap-2 transition-colors font-bold">
+                    <i data-lucide="phone" class="w-4 h-4"></i> 081 750 0882
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 h-20 flex justify-between items-center">
+            <div class="flex flex-col cursor-pointer" onclick="scrollToSection('home')">
+                <h1 class="text-2xl font-extrabold leading-none text-blue-950 tracking-tight">POROTO TRADING</h1>
+                <p class="text-[10px] uppercase tracking-[0.3em] text-blue-600 font-extrabold mt-1">Refrigeration & HVAC Expert SA</p>
+            </div>
+
+            <!-- Desktop Nav -->
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#home" class="nav-link text-sm font-semibold text-slate-600 hover:text-blue-600 active">Home</a>
+                <a href="#about" class="nav-link text-sm font-semibold text-slate-600 hover:text-blue-600">About</a>
+                <a href="#services" class="nav-link text-sm font-semibold text-slate-600 hover:text-blue-600">Services</a>
+                <a href="#gallery" class="nav-link text-sm font-semibold text-slate-600 hover:text-blue-600">Gallery</a>
+                <a href="#contact" class="nav-link text-sm font-semibold text-slate-600 hover:text-blue-600">Contact</a>
+                <a href="#booking" class="bg-blue-600 text-white px-7 py-3 rounded-full text-sm font-bold hover:bg-blue-700 transition-all shadow-lg hover:shadow-blue-200 active:scale-95">Book Service</a>
+            </div>
+
+            <button class="md:hidden p-2 text-blue-950" onclick="toggleMobileMenu()">
+                <i data-lucide="menu" id="menu-icon"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t p-6 flex flex-col gap-6 shadow-2xl absolute w-full top-20 left-0">
+            <a href="#home" onclick="toggleMobileMenu()" class="text-left font-bold text-xl text-slate-800">Home</a>
+            <a href="#about" onclick="toggleMobileMenu()" class="text-left font-bold text-xl text-slate-800">About Us</a>
+            <a href="#services" onclick="toggleMobileMenu()" class="text-left font-bold text-xl text-slate-800">Our Services</a>
+            <a href="#gallery" onclick="toggleMobileMenu()" class="text-left font-bold text-xl text-slate-800">Work Gallery</a>
+            <a href="#contact" onclick="toggleMobileMenu()" class="text-left font-bold text-xl text-slate-800">Contact</a>
+            <hr>
+            <a href="tel:0817500882" class="bg-blue-600 text-white text-center py-4 rounded-xl font-bold text-lg">Call Now</a>
+        </div>
+    </nav>
+
+    <main class="flex-grow">
+        <!-- HOME SECTION -->
+        <section id="home" class="page-section">
+            <!-- Hero Section -->
+            <div class="relative h-[650px] flex items-center bg-slate-900 overflow-hidden">
+                <div class="absolute inset-0">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipPSYBPLlxGnKRo_yr5Zz97ORNIMiI8Djmi0I2gU=s1600" class="w-full h-full object-cover" alt="Poroto Trading HVAC Office South Africa">
+                    <div class="absolute inset-0 bg-blue-950/70 mix-blend-multiply"></div>
+                </div>
+                <div class="relative max-w-7xl mx-auto px-4 w-full">
+                    <div class="max-w-3xl">
+                        <div class="gsap-hero h-px w-20 bg-blue-500 mb-6"></div>
+                        <h2 class="gsap-hero text-5xl md:text-7xl font-extrabold text-white mb-6 leading-[1.1]">
+                            Stay Cool with Expert <span class="text-blue-400">SA Cooling Solutions</span>
+                        </h2>
+                        <p class="gsap-hero text-xl text-slate-200 mb-10 max-w-xl leading-relaxed">
+                            Reliable refrigeration and air-conditioning services for homes and businesses across South Africa. Pretoria's trusted HVAC specialists, available 24/7 for all emergencies.
+                        </p>
+                        <div class="gsap-hero flex flex-col sm:flex-row gap-5">
+                            <a href="#booking" class="group bg-blue-600 hover:bg-blue-500 text-white px-10 py-5 rounded-2xl font-bold flex items-center justify-center gap-3 transition-all shadow-xl shadow-blue-900/40">
+                                <i data-lucide="calendar" class="w-5 h-5"></i> Schedule Appointment
+                                <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+                            </a>
+                            <a href="tel:0817500882" class="bg-white/10 backdrop-blur-md hover:bg-white/20 text-white border border-white/30 px-10 py-5 rounded-2xl font-bold flex items-center justify-center gap-3 transition-all">
+                                <i data-lucide="phone" class="w-5 h-5"></i> Emergency Call
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Features -->
+            <div class="py-24 bg-white">
+                <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-12">
+                    <div class="gsap-reveal flex gap-6">
+                        <div class="flex-shrink-0 w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center text-blue-600">
+                            <i data-lucide="snowflake" class="w-8 h-8"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold text-slate-900 mb-2">Expert Installation</h4>
+                            <p class="text-slate-500 text-sm leading-relaxed">Precision fitting for all major split and ducted AC systems in South Africa.</p>
+                        </div>
+                    </div>
+                    <div class="gsap-reveal flex gap-6">
+                        <div class="flex-shrink-0 w-16 h-16 bg-green-50 rounded-2xl flex items-center justify-center text-green-600">
+                            <i data-lucide="zap" class="w-8 h-8"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold text-slate-900 mb-2">Energy Efficient</h4>
+                            <p class="text-slate-500 text-sm leading-relaxed">We optimize your units to reduce electricity consumption and costs for SA homeowners.</p>
+                        </div>
+                    </div>
+                    <div class="gsap-reveal flex gap-6">
+                        <div class="flex-shrink-0 w-16 h-16 bg-red-50 rounded-2xl flex items-center justify-center text-red-600">
+                            <i data-lucide="clock" class="w-8 h-8"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold text-slate-900 mb-2">24/7 Availability</h4>
+                            <p class="text-slate-500 text-sm leading-relaxed">Refrigeration emergency? Our SA team is on standby 24 hours a day.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="page-section py-24 px-4 max-w-5xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="gsap-reveal">
+                    <h2 class="text-4xl font-extrabold text-blue-950 mb-8 leading-tight">Your Local Climate Control Experts in South Africa</h2>
+                    <div class="space-y-6 text-slate-600 text-lg leading-relaxed">
+                        <p>Based in the heart of Pretoria, <span class="font-bold text-blue-600">Poroto Trading</span> has become the go-to name for reliable HVAC services in Arcadia, the greater Gauteng region, and across South Africa.</p>
+                        <p>We believe that "good enough" isn't enough when it comes to your refrigeration. Our technicians are factory-trained and equipped with the latest diagnostic tools to ensure your systems perform at peak efficiency.</p>
+                        <div class="pt-6 border-t border-slate-100 flex items-center gap-6">
+                            <div>
+                                <div class="text-3xl font-extrabold text-blue-600">35+</div>
+                                <div class="text-sm text-slate-400 font-bold uppercase">Happy Clients</div>
+                            </div>
+                            <div>
+                                <div class="text-3xl font-extrabold text-blue-600">24/7</div>
+                                <div class="text-sm text-slate-400 font-bold uppercase">SA Support</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="gsap-reveal relative">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipOh8fz9Iy52hyIIljSgAtLg0w2iauafh0h6YaKC=s1600" class="rounded-[2.5rem] shadow-2xl w-full object-cover aspect-square" alt="Poroto Office Location SA">
+                    <div class="absolute -bottom-6 -left-6 bg-blue-600 text-white p-8 rounded-3xl shadow-xl hidden lg:block">
+                        <p class="text-sm font-bold uppercase tracking-widest mb-1">Located at</p>
+                        <p class="text-xl font-bold">Arcadia, Pretoria, SA</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section id="services" class="page-section py-24 px-4 max-w-7xl mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl font-extrabold text-blue-950 mb-4">Core Services for South Africa</h2>
+                <p class="text-slate-500 max-w-2xl mx-auto">From domestic fridge repairs to complex industrial HVAC installations, we handle SA's cooling needs with precision.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="gsap-reveal bg-white p-10 rounded-[2rem] shadow-sm border border-slate-100 hover:shadow-xl hover:border-blue-100 transition-all">
+                    <div class="w-14 h-14 bg-blue-600 text-white rounded-2xl flex items-center justify-center mb-8"><i data-lucide="wind"></i></div>
+                    <h4 class="text-2xl font-bold mb-4">AC Installation</h4>
+                    <p class="text-slate-500 leading-relaxed mb-6">Expert installation of wall-mounted split units, cassettes, and central ducted systems for SA homes and offices.</p>
+                    <ul class="space-y-3 text-sm font-semibold text-slate-700">
+                        <li class="flex items-center gap-2 text-blue-600"><i data-lucide="check" class="w-4 h-4"></i> Energy-efficient units</li>
+                        <li class="flex items-center gap-2 text-blue-600"><i data-lucide="check" class="w-4 h-4"></i> SA Certified technicians</li>
+                    </ul>
+                </div>
+                <div class="gsap-reveal bg-white p-10 rounded-[2rem] shadow-sm border border-slate-100 hover:shadow-xl hover:border-blue-100 transition-all">
+                    <div class="w-14 h-14 bg-blue-950 text-white rounded-2xl flex items-center justify-center mb-8"><i data-lucide="snowflake"></i></div>
+                    <h4 class="text-2xl font-bold mb-4">SA Refrigeration</h4>
+                    <p class="text-slate-500 leading-relaxed mb-6">Commercial and domestic fridge repairs. We handle gas refilling, compressor replacements, and thermostats across Gauteng.</p>
+                    <ul class="space-y-3 text-sm font-semibold text-slate-700">
+                        <li class="flex items-center gap-2 text-blue-900"><i data-lucide="check" class="w-4 h-4"></i> Same-day repair</li>
+                        <li class="flex items-center gap-2 text-blue-900"><i data-lucide="check" class="w-4 h-4"></i> 24/7 SA Emergency support</li>
+                    </ul>
+                </div>
+                <div class="gsap-reveal bg-white p-10 rounded-[2rem] shadow-sm border border-slate-100 hover:shadow-xl hover:border-blue-100 transition-all">
+                    <div class="w-14 h-14 bg-blue-400 text-white rounded-2xl flex items-center justify-center mb-8"><i data-lucide="settings"></i></div>
+                    <h4 class="text-2xl font-bold mb-4">HVAC Maintenance</h4>
+                    <p class="text-slate-500 leading-relaxed mb-6">Preventative maintenance plans for South African businesses to avoid costly breakdowns.</p>
+                    <ul class="space-y-3 text-sm font-semibold text-slate-700">
+                        <li class="flex items-center gap-2 text-blue-400"><i data-lucide="check" class="w-4 h-4"></i> Filter & duct cleaning</li>
+                        <li class="flex items-center gap-2 text-blue-400"><i data-lucide="check" class="w-4 h-4"></i> Efficiency audit</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALLERY SECTION -->
+        <section id="gallery" class="page-section py-24 px-4 max-w-7xl mx-auto">
+            <h2 class="text-4xl font-extrabold text-blue-950 mb-12 text-center">SA Work Portfolio</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="gsap-reveal overflow-hidden rounded-[2rem] shadow-lg group h-80">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipOmlcVIvkohMmIfsvNJXSJgBJFpzWbgmyoBSAuW=s1600" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" alt="Poroto Trading Main SA">
+                </div>
+                <div class="gsap-reveal overflow-hidden rounded-[2rem] shadow-lg group h-80">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipPSYBPLlxGnKRo_yr5Zz97ORNIMiI8Djmi0I2gU=s1600" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" alt="Office Facility SA">
+                </div>
+                <div class="gsap-reveal overflow-hidden rounded-[2rem] shadow-lg group h-80">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipOLkGrevSwXsuy26SDHHOU4RWk7IQtnwMWSbRFp=s1600" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" alt="Equipment Installation SA">
+                </div>
+                <div class="gsap-reveal overflow-hidden rounded-[2rem] shadow-lg group h-80">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipOh8fz9Iy52hyIIljSgAtLg0w2iauafh0h6YaKC=s1600" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" alt="Identity Sign SA">
+                </div>
+                <div class="gsap-reveal overflow-hidden rounded-[2rem] shadow-lg group h-80">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipP4Qxc4NyhXCPvyKcGi2omC7zmdkz7Ds-7Ffxu6=s1600" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" alt="Work Environment SA">
+                </div>
+                <div class="gsap-reveal overflow-hidden rounded-[2rem] shadow-lg group h-80">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipM2B9hd1YbSYr2C1OvTCdSSRgnq8NgnSD8Du57H=s1600" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" alt="Technical Component SA">
+                </div>
+            </div>
+        </section>
+
+        <!-- BOOKING SECTION -->
+        <section id="booking" class="page-section py-24 px-4 max-w-4xl mx-auto">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden border border-slate-100">
+                <div class="bg-blue-950 p-12 text-white text-center">
+                    <h2 class="text-3xl font-extrabold mb-3">Book Your SA Technician</h2>
+                    <p class="text-blue-300 font-medium">Fast, reliable cooling solutions across Gauteng and South Africa.</p>
+                </div>
+                <div class="p-12">
+                    <form id="bookingForm" class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <label class="block text-xs font-black text-slate-400 uppercase tracking-widest mb-3">Full Name</label>
+                            <input type="text" required class="w-full p-5 bg-slate-50 border-0 rounded-2xl outline-none focus:ring-2 focus:ring-blue-500 transition-all" placeholder="John Doe">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-black text-slate-400 uppercase tracking-widest mb-3">Contact Number</label>
+                            <input type="tel" required class="w-full p-5 bg-slate-50 border-0 rounded-2xl outline-none focus:ring-2 focus:ring-blue-500 transition-all" placeholder="081 750 0882">
+                        </div>
+                        <div class="md:col-span-2">
+                            <label class="block text-xs font-black text-slate-400 uppercase tracking-widest mb-3">Service Required</label>
+                            <select class="w-full p-5 bg-slate-50 border-0 rounded-2xl outline-none focus:ring-2 focus:ring-blue-500 transition-all appearance-none">
+                                <option>Air Conditioning Repair</option>
+                                <option>New System Installation</option>
+                                <option>Fridge/Freezer Maintenance</option>
+                                <option>Commercial HVAC Service</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-black text-slate-400 uppercase tracking-widest mb-3">Preferred Date</label>
+                            <input type="date" required class="w-full p-5 bg-slate-50 border-0 rounded-2xl outline-none focus:ring-2 focus:ring-blue-500 transition-all">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-black text-slate-400 uppercase tracking-widest mb-3">Time Preference</label>
+                            <input type="time" required class="w-full p-5 bg-slate-50 border-0 rounded-2xl outline-none focus:ring-2 focus:ring-blue-500 transition-all">
+                        </div>
+                        <div class="md:col-span-2">
+                            <button type="submit" class="w-full bg-blue-600 text-white py-6 rounded-2xl font-black text-lg shadow-xl hover:bg-blue-700 transition-all active:scale-95">REQUEST CONFIRMATION</button>
+                        </div>
+                    </form>
+                    <div id="bookingSuccess" class="hidden text-center py-16 animate-in fade-in zoom-in">
+                        <div class="bg-green-100 text-green-600 w-24 h-24 rounded-full flex items-center justify-center mx-auto mb-8"><i data-lucide="check-circle-2" class="w-12 h-12"></i></div>
+                        <h3 class="text-3xl font-extrabold text-blue-950 mb-3">Booking Requested!</h3>
+                        <p class="text-slate-500 text-lg mb-8">We have received your details. A technician will contact you shortly.</p>
+                        <a href="#home" class="text-blue-600 font-extrabold flex items-center gap-2 mx-auto w-fit"><i data-lucide="arrow-left"></i> Back to Home</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="page-section py-24 px-4 max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="text-4xl font-extrabold text-blue-950 mb-8">Contact Our SA Office</h2>
+                    <p class="text-lg text-slate-500 mb-12 leading-relaxed">Need urgent help in South Africa? Our team is standing by 24/7. Reach out via phone, WhatsApp, or email.</p>
+                    
+                    <div class="space-y-8">
+                        <div class="flex gap-6 items-start">
+                            <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-100 text-blue-600"><i data-lucide="map-pin" class="w-6 h-6"></i></div>
+                            <div>
+                                <h4 class="font-bold text-xl text-slate-900">Visit Us</h4>
+                                <p class="text-slate-500 mt-1">362 Leyds St, Arcadia, Pretoria, 0002, SA</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6 items-start">
+                            <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-100 text-green-600"><i data-lucide="message-square" class="w-6 h-6"></i></div>
+                            <div>
+                                <h4 class="font-bold text-xl text-slate-900">WhatsApp</h4>
+                                <p class="text-slate-500 mt-1">081 750 0882 (Instant SA Support)</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6 items-start">
+                            <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-100 text-blue-950"><i data-lucide="phone" class="w-6 h-6"></i></div>
+                            <div>
+                                <h4 class="font-bold text-xl text-slate-900">Direct Line</h4>
+                                <p class="text-slate-500 mt-1">081 750 0882</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-12 rounded-[3rem] shadow-xl border border-slate-100">
+                    <h3 class="text-2xl font-bold mb-8 text-blue-950">Send an Enquiry</h3>
+                    <form class="space-y-6">
+                        <input type="text" placeholder="Full Name" class="w-full p-5 border-0 bg-slate-50 rounded-2xl outline-none focus:ring-2 focus:ring-blue-600 transition-all">
+                        <input type="email" placeholder="Email Address" class="w-full p-5 border-0 bg-slate-50 rounded-2xl outline-none focus:ring-2 focus:ring-blue-600 transition-all">
+                        <textarea placeholder="Tell us about your requirements..." class="w-full p-5 border-0 bg-slate-50 rounded-2xl outline-none focus:ring-2 focus:ring-blue-600 transition-all h-36"></textarea>
+                        <button type="submit" class="w-full bg-blue-950 text-white py-5 rounded-2xl font-bold hover:bg-black transition-all">SEND MESSAGE</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-blue-950 text-white pt-24 pb-32 md:pb-12 px-4 mt-20">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-12 lg:gap-20">
+            <div class="md:col-span-1">
+                <div class="flex flex-col mb-8">
+                    <h1 class="text-2xl font-extrabold leading-none text-white tracking-tight">POROTO TRADING</h1>
+                    <p class="text-[9px] uppercase tracking-[0.3em] text-blue-400 font-extrabold mt-1">HVAC & REFRIGERATION SA</p>
+                </div>
+                <p class="text-slate-400 text-sm leading-relaxed mb-8">
+                    South Africa's premier HVAC specialists since 2017. We pride ourselves on rapid response times and technical excellence across Gauteng and beyond.
+                </p>
+                <div class="flex gap-4">
+                    <a href="https://wa.me/27817500882" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-green-500 transition-colors"><i data-lucide="message-circle" class="w-5 h-5"></i></a>
+                    <a href="tel:0817500882" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-blue-600 transition-colors"><i data-lucide="phone" class="w-5 h-5"></i></a>
+                </div>
+            </div>
+            
+            <div>
+                <h4 class="font-bold mb-8 text-blue-400 uppercase tracking-widest text-xs">Our SA Services</h4>
+                <ul class="space-y-4 text-slate-300 text-sm">
+                    <li class="flex items-center gap-2 group cursor-pointer">
+                        <i data-lucide="chevron-right" class="w-3 h-3 text-blue-500 group-hover:translate-x-1 transition-transform"></i> 
+                        <a href="#services" class="hover:text-white transition-colors">AC Installation</a>
+                    </li>
+                    <li class="flex items-center gap-2 group cursor-pointer">
+                        <i data-lucide="chevron-right" class="w-3 h-3 text-blue-500 group-hover:translate-x-1 transition-transform"></i> 
+                        <a href="#services" class="hover:text-white transition-colors">Fridge Repairs</a>
+                    </li>
+                    <li class="flex items-center gap-2 group cursor-pointer">
+                        <i data-lucide="chevron-right" class="w-3 h-3 text-blue-500 group-hover:translate-x-1 transition-transform"></i> 
+                        <a href="#services" class="hover:text-white transition-colors">HVAC Maintenance</a>
+                    </li>
+                    <li class="flex items-center gap-2 group cursor-pointer">
+                        <i data-lucide="chevron-right" class="w-3 h-3 text-blue-500 group-hover:translate-x-1 transition-transform"></i> 
+                        <a href="#services" class="hover:text-white transition-colors">Commercial Cooling SA</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="font-bold mb-8 text-blue-400 uppercase tracking-widest text-xs">Navigation</h4>
+                <ul class="space-y-4 text-slate-300 text-sm">
+                    <li><a href="#home" class="hover:text-white">Home</a></li>
+                    <li><a href="#about" class="hover:text-white">About Us</a></li>
+                    <li><a href="#gallery" class="hover:text-white">Gallery</a></li>
+                    <li><a href="#contact" class="hover:text-white">Contact</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="font-bold mb-8 text-blue-400 uppercase tracking-widest text-xs">SA Local Office</h4>
+                <div class="space-y-6 text-slate-400 text-sm">
+                    <div class="flex gap-4">
+                        <i data-lucide="map-pin" class="text-blue-500 flex-shrink-0"></i>
+                        <span>362 Leyds St, Arcadia,<br>Pretoria, 0002, South Africa</span>
+                    </div>
+                    <div class="flex gap-4">
+                        <i data-lucide="phone" class="text-blue-500 flex-shrink-0"></i>
+                        <span class="font-bold text-white">081 750 0882</span>
+                    </div>
+                    <div class="flex gap-4">
+                        <i data-lucide="clock" class="text-blue-500 flex-shrink-0"></i>
+                        <span>Open 24/7 Monday - Sunday</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto border-t border-white/5 mt-20 pt-8 text-center text-slate-500 text-[10px] uppercase tracking-widest">
+            &copy; <span id="year"></span> POROTO TRADING SOUTH AFRICA. ALL RIGHTS RESERVED. DESIGNED FOR EXCELLENCE.
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky Float -->
+    <div class="fixed bottom-6 left-6 right-6 flex gap-3 md:hidden z-[60]">
+        <a href="tel:0817500882" class="flex-1 bg-blue-700 text-white rounded-2xl flex items-center justify-center gap-2 font-black py-4 shadow-2xl shadow-blue-900/40">
+            <i data-lucide="phone" class="w-5 h-5"></i> CALL
+        </a>
+        <a href="https://wa.me/27817500882" class="flex-1 bg-green-500 text-white rounded-2xl flex items-center justify-center gap-2 font-black py-4 shadow-2xl shadow-green-900/40 whatsapp-pulse">
+            <i data-lucide="message-square" class="w-5 h-5"></i> WHATSAPP
+        </a>
+    </div>
+
+    <!-- Desktop WhatsApp Bubble -->
+    <a href="https://wa.me/27817500882" class="hidden md:flex fixed bottom-10 right-10 bg-green-500 text-white p-5 rounded-full shadow-2xl z-50 hover:scale-110 transition-all items-center gap-3 group whatsapp-pulse">
+        <span class="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-300 font-bold whitespace-nowrap">How can we help in SA?</span>
+        <i data-lucide="message-circle" class="w-7 h-7"></i>
+    </a>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Register GSAP ScrollTrigger
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Footer Year
+        document.getElementById('year').innerText = new Date().getFullYear();
+
+        // GSAP Animations Logic
+        function initAnimations() {
+            // Hero Animation
+            gsap.from(".gsap-hero", {
+                duration: 1.2,
+                y: 50,
+                opacity: 0,
+                stagger: 0.2,
+                ease: "power4.out"
+            });
+
+            // Reveal Sections on Scroll
+            gsap.utils.toArray(".gsap-reveal").forEach(el => {
+                gsap.to(el, {
+                    scrollTrigger: {
+                        trigger: el,
+                        start: "top 85%",
+                        toggleActions: "play none none none"
+                    },
+                    opacity: 1,
+                    y: 0,
+                    duration: 1,
+                    ease: "power3.out"
+                });
+            });
+        }
+
+        // Run animations on load
+        window.addEventListener('load', initAnimations);
+
+        // Mobile Menu Toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Active Nav Highlighter logic for landing page
+        window.addEventListener('scroll', () => {
+            let current = '';
+            const sections = document.querySelectorAll('.page-section');
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (pageYOffset >= sectionTop - 100) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').includes(current)) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Form Handling
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            this.classList.add('hidden');
+            document.getElementById('bookingSuccess').classList.remove('hidden');
+            
+            setTimeout(() => {
+                this.reset();
+                this.classList.remove('hidden');
+                document.getElementById('bookingSuccess').classList.add('hidden');
+            }, 6000);
+        });
+    </script>
+</body>
+</html>
